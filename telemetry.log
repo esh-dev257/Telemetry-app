@@ -1,0 +1,12 @@
+
+{"Id":1,"Timestamp":"2026-01-17T10:10:10.123Z","Temperature":790.1,"Position":"12.34,56.78","Pressure":11.2,"Humidity":896,"Velocity":38.4,"Status":"OK","BatteryLevel":50}
+
+
+{"Id":2,"Timestamp":"2026-01-17T10:10:10.123Z","Temperature":5.1,"Position":"12.34,56.78","Pressure":11.2,"Humidity":896,"Velocity":38.4,"Status":"OK","BatteryLevel":50}
+
+
+{"Id":3,"Timestamp":"2026-01-17T10:10:10.123Z","Temperature":5.1,"Position":"12.34,56.78","Pressure":11.2,"Humidity":896,"Velocity":38.4,"Status":"OK","BatteryLevel":50}
+
+{"Id":4,"Timestamp":"2026-01-17T10:10:10.123Z","Temperature":5.1,"Position":"12.34,56.78","Pressure":11.2,"Humidity":896,"Velocity":38.4,"Status":"OK","BatteryLevel":50}
+
+
